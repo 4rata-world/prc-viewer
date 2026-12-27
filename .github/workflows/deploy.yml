@@ -10,9 +10,6 @@ permissions:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: prc-viewer
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
