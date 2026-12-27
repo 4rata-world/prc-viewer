@@ -1,4 +1,1 @@
-export default {
-  base: "./",
-  optimizeDeps: { exclude: ["nanoprc"] },
-};
+export default { base: "./" };

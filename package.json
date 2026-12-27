@@ -1,17 +1,15 @@
 {
-  "name": "prc-viewer",
+  "name": "glb-viewer",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "license": "AGPL-3.0-or-later",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
-    "nanoprc": "^0.2.0",
-    "pdf-lib": "^1.17.1"
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "vite": "^8.4.6"
